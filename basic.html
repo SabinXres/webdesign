@@ -1,11 +1,12 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Basic Html</title>
+    <title>Basic HTML</title>
 
     <link rel="stylesheet" href="style.css">
 
@@ -13,10 +14,13 @@
         table {
             background-color: skyblue;
             border-collapse: collapse;
+            width: 80%;
         }
 
         th, td {
             padding: 15px;
+            border: 1px solid black;
+            text-align: center;
         }
 
         th {
@@ -24,26 +28,48 @@
             color: white;
         }
 
-        tr:nth-child(odd) {
+        tbody tr:nth-child(odd) {
             background-color: aquamarine;
         }
 
-        tr:nth-child(even) {
+        tbody tr:nth-child(even) {
             background-color: black;
             color: white;
         }
+
+        /* Unordered list with dot bullets */
+        ul {
+            list-style-type: disc;
+        }
+
+        li {
+            padding: 5px;
+        }
+
+        dt {
+            font-weight: bold;
+            color: blue;
+        }
+
+        h1 {
+            background-color: red;
+            color: white;
+        }
     </style>
+
 </head>
 
 <body>
 
-    <h1 style="background-color: red;">This is h1</h1>
+    <!-- Headings -->
+    <h1>This is h1</h1>
     <h2>This is h2</h2>
     <h3><i>This is h3</i></h3>
     <h4>This is h4</h4>
     <h5>This is h5</h5>
     <h6>This is h6</h6>
 
+    <!-- Block Elements -->
     <div>
         This is also a block element
     </div>
@@ -52,16 +78,18 @@
         <b>This is also a block element</b>
     </p>
 
-    <a href="">Home</a>
-    <a href="">About</a>
-    <a href="">Contact us</a>
+    <!-- Anchor Tags -->
+    <a href="home.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact Us</a>
 
-    <table border="1" id="table">
+    <!-- Table -->
+    <h2>Student Information</h2>
 
+    <table>
         <thead>
             <tr>
-                <th colspan="2"> Full Name</th>
-               
+                <th colspan="2">Full Name</th>
                 <th>Phone</th>
                 <th>Address</th>
             </tr>
@@ -100,11 +128,42 @@
                 <td>Mohn</td>
                 <td>Cena</td>
                 <td>9863058435</td>
-                
             </tr>
         </tbody>
-
     </table>
+
+    <!-- Unordered List -->
+    <h3>Mobile Phone Brands</h3>
+
+    <ul>
+        <li>Apple</li>
+        <li>Samsung</li>
+        <li>Xiaomi</li>
+        <li>Realme</li>
+    </ul>
+
+    <!-- Ordered List -->
+    <h3>Exam Orders (Ordered List)</h3>
+
+    <ol type="1">
+        <li>Sem 1</li>
+        <li>Sem 2</li>
+        <li>Sem 3</li>
+    </ol>
+
+    <!-- Description List -->
+    <h3>Description List</h3>
+
+    <dl>
+        <dt>Title</dt>
+        <dd>Description</dd>
+
+        <dt>HTML</dt>
+        <dd>HyperText Markup Language</dd>
+
+        <dt>CSS</dt>
+        <dd>Cascading Style Sheets</dd>
+    </dl>
 
 </body>
 </html>
