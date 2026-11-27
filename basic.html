@@ -1,27 +1,110 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Basic Html</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        table {
+            background-color: skyblue;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            padding: 15px;
+        }
+
+        th {
+            background-color: rgb(98, 76, 121);
+            color: white;
+        }
+
+        tr:nth-child(odd) {
+            background-color: aquamarine;
+        }
+
+        tr:nth-child(even) {
+            background-color: black;
+            color: white;
+        }
+    </style>
 </head>
+
 <body>
+
     <h1 style="background-color: red;">This is h1</h1>
-    <h2>This is h1</h2>
-    <h3><i>This is h1</i></h3>
-    <h4>This is h1</h4>
-    <h5>This is h1</h5>
-    <h6>This is h1</h6>
+    <h2>This is h2</h2>
+    <h3><i>This is h3</i></h3>
+    <h4>This is h4</h4>
+    <h5>This is h5</h5>
+    <h6>This is h6</h6>
+
     <div>
         This is also a block element
     </div>
+
     <p>
-        <b>This is also block element</b>
+        <b>This is also a block element</b>
     </p>
+
     <a href="">Home</a>
     <a href="">About</a>
     <a href="">Contact us</a>
-    
+
+    <table border="1" id="table">
+
+        <thead>
+            <tr>
+                <th colspan="2"> Full Name</th>
+               
+                <th>Phone</th>
+                <th>Address</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>John</td>
+                <td>Camper</td>
+                <td>9814567821</td>
+                <td>Lalitpur</td>
+            </tr>
+
+            <tr>
+                <td>John</td>
+                <td>Cena</td>
+                <td>9863098435</td>
+                <td>Ktm</td>
+            </tr>
+
+            <tr>
+                <td>Firoj</td>
+                <td>Khan</td>
+                <td>9863098435</td>
+                <td>Kalimantu</td>
+            </tr>
+
+            <tr>
+                <td>Bohaohn</td>
+                <td>Cena</td>
+                <td>9883098485</td>
+                <td rowspan="2">Saranpur</td>
+            </tr>
+
+            <tr>
+                <td>Mohn</td>
+                <td>Cena</td>
+                <td>9863058435</td>
+                
+            </tr>
+        </tbody>
+
+    </table>
 
 </body>
 </html>
