@@ -1,0 +1,166 @@
+
+      * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+        }
+        #nav_bar {
+            background-color: purple;
+            padding: 15px;
+            text-align: center;
+        }
+        #nav_bar a {
+            color: white;
+            margin: 20px;
+            text-decoration: none;
+            font-size: 18px;
+        }
+        #nav_bar a:hover {
+            color: yellow;
+        }
+        
+        .products {
+            padding: 30px;
+            text-align: center;
+            background-color: purple;
+        }
+
+        .products h2 {
+            margin-bottom: 25px;
+        }
+
+        .product-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+           
+        }
+
+        .product-card {
+            background-color: white;
+            width: 300px;
+            padding: 15px;
+            border-radius: 3%;
+            
+          
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 150px;
+            object-fit: contain;
+        }
+
+        .product-card h3 {
+            margin: 10px;
+        }
+
+        .product-card p {
+            color: black;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        footer {
+            background-color: purple;
+            color: white;
+            text-align: center;
+            padding: 30px;
+            margin-top: 30px;
+        }
+
+
+            #slider {
+                height: 200px;
+                width: 100%;
+                background-color: #f4f4f4;
+                display: flex;
+            }
+      #left{
+    width: 50%;
+    background-color: blueviolet;
+    }
+    
+        #right{
+            width: 50%;
+            background-color:red;
+        }
+
+        #top{
+            height: 50%;
+            background-color: aqua;
+        }
+
+        #bottom{
+            height: 50%;
+            background-color: black;
+        }
+        .products button{
+            background-color: black;
+            width: 180px;
+            border-radius: 30px;
+            height: 50px;
+            margin-top: 3%;
+        }
+        .products button p{
+            color: white;
+            font-size: small;
+        }
+        #login_form{
+            height: 250px;
+            width: 300px;
+            padding: 15px;
+            background-color: rgb(160, 103, 160);
+            display: flex;
+            border-radius: 30px;
+           padding: 20px;
+            justify-content: center;
+            align-items: center;
+          box-shadow: 3px 15px 17px purple ;
+        
+            
+           
+        } 
+#login_form {
+    height: 350px;
+    width: 400px;
+    padding: 20px;
+    background-color: rgb(160, 103, 160);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 30px;
+    box-shadow: 3px 15px 17px purple;
+    border: 3px  solid rgb(80, 74, 74);
+}
+
+#login_container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px;
+}
+#login_form label{
+    display: inline-block;
+    width: 80px;
+}
+#username,
+#password,#firstname,#lastname,#password_rgr,#phone,#email {
+    border-radius: 30px;
+    padding: 8px;
+    margin: 5px;
+}
+
+#submit_btn {
+    margin-top: 10px;
+    font-size: 17px;
+    padding: 5px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
